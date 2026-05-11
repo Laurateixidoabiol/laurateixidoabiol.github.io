@@ -42,5 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
     return;
   }
   const basePath = container.dataset.basePath || '';
-  container.innerHTML = data.posts.map(p => renderCard(p, basePath)).join('');
+  // Filtrar los posts con status "hidden" (no se muestran en la web)
+  const visible = data.posts.filter(p => p.status !== 'hidden');
+  container.innerHTML = visible.map(p => renderCard(p, basePath)).join('');
 });

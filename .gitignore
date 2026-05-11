@@ -1,0 +1,76 @@
+# Datos personales y material fuente (CV, documentos privados)
+data/
+
+# Archivos fuente originales de imágenes (mantener solo las versiones optimizadas)
+assets/images/*.HEIC
+assets/images/*.heic
+assets/images/*.psd
+assets/images/*.ai
+assets/images/*.xcf
+assets/images/*.sketch
+
+# Archivos de WSL / Windows
+*:Zone.Identifier
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editores e IDEs
+.vscode/
+.idea/
+.history/
+*.swp
+*.swo
+*.swn
+*~
+.project
+.settings/
+
+# Logs y caché
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.cache/
+.parcel-cache/
+.tmp/
+tmp/
+
+# Node (por si se añade tooling en el futuro)
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build artifacts (por si se añade un bundler)
+dist/
+build/
+.output/
+.next/
+.nuxt/
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Cobertura y tests
+coverage/
+.nyc_output/
+
+# Sistema y backups
+*.bak
+*.backup
+*.orig
+
+# Borradores locales
+draft/
+drafts/
+TODO.local.md
+NOTES.local.md
